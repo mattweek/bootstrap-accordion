@@ -2,7 +2,7 @@
 
 ## Summary
 
-Short summary on functionality and used technologies.
+A simple BootStrap accordion for SPFX, allowing for selection of background colors, text colors, and icon selection
 
 [picture of the solution in action, if possible]
 
